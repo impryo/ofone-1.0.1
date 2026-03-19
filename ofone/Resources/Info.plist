@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Bluetooth разрешения (обязательно для MultipeerConnectivity) -->
+    <key>NSBluetoothAlwaysUsageDescription</key>
+    <string>MeshTalk использует Bluetooth для обнаружения устройств рядом и отправки зашифрованных сообщений без интернета.</string>
+
+    <key>NSBluetoothPeripheralUsageDescription</key>
+    <string>MeshTalk использует Bluetooth для связи с ближайшими устройствами.</string>
+
+    <!-- Локальная сеть (MultipeerConnectivity использует Wi-Fi Direct) -->
+    <key>NSLocalNetworkUsageDescription</key>
+    <string>MeshTalk использует локальную сеть для обнаружения и соединения с устройствами поблизости.</string>
+
+    <!-- Bonjour для MPC discovery -->
+    <key>NSBonjourServices</key>
+    <array>
+        <string>_meshtalk-v1._tcp</string>
+        <string>_meshtalk-v1._udp</string>
+    </array>
+
+    <!-- Ориентация экрана -->
+    <key>UISupportedInterfaceOrientations</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+    </array>
+
+    <key>UILaunchScreen</key>
+    <dict/>
+</dict>
+</plist>
